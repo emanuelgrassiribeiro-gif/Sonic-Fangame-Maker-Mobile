@@ -1,0 +1,23 @@
+# Sonic Fangame Maker Mobile — protótipo inicial
+
+Este é o projeto-fonte inicial em Godot 4, preparado para interface vertical e textos em Português/Inglês.
+
+## O que já está incluído
+- Tela de boas-vindas com alternância de idioma.
+- Área de projetos com criação, abertura e exclusão.
+- Assistente de criação dividido em etapas.
+- Escolha de sequência inicial e organização dos menus.
+- Cinco categorias do Sprites Editor.
+- Campos para descrever personagens, sprites, formas Super, história, créditos, esmeraldas, Special Stages e chefões.
+- Salvamento local dos projetos em JSON.
+
+## Importante
+Este é o primeiro protótipo funcional da estrutura, não a versão final completa. Ainda faltam os editores gráficos reais de sprites, animação, preview/jogo executável, importação de imagens, lógica de personagens e chefões, criação jogável de Special Stages, testes e exportação Android.
+
+## Abrir no Android
+1. Instale o Godot Editor para Android.
+2. Extraia este ZIP para uma pasta acessível.
+3. No Godot, importe/abra o projeto selecionando a pasta que contém `project.godot`.
+4. Execute o projeto pelo botão Play.
+
+A exportação de APK exige configurar os templates de exportação e o Android SDK. O projeto ainda não contém APK compilado.
